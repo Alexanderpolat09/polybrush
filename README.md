@@ -127,3 +127,4 @@ No. Polybrush installs and runs independently, though ProBuilder meshes are a co
 Polybrush and Unity are trademarks of Unity Technologies. Sculpting, painting, and scatter behavior depends on the shader and mesh setup in each project, so results vary by asset and Unity version.
 
 <!-- m:ebcfa6245b -->
+
